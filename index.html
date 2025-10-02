@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="gasolina, etanol, calculadora, combustível, preço">
+    <meta name="description" content="Uma calculadora simples para ajudar a decidir entre gasolina e etanol">
+    <link rel="stylesheet" href="./style.css">
+    <title>Calculadora de Gasolina ou Etanol</title>
+</head>
+
+<body>
+    <main class="container">
+        <img src="./assets/logo.png" alt="logo da calculadora de gasolina ou etanol">
+        <h1 class="title">Qual melhor opção?</h1>
+
+        <form id="fuelForm">
+            <label class="label" for="gasolinePrice">Preço da Gasolina (R$):</label>
+            <input class="input" type="number" id="gasolinePrice" step="0.01" required>
+         
+            <label class="label" for="ethanolPrice">Preço do Etanol (R$):</label>
+            <input class="input" type="number" id="ethanolPrice" step="0.01" required>
+
+            <button class="button" type="submit">Calcular</button>
+        </form>
+
+        <section class="result">
+            <span id="resultText">Compensa usar álcool?</span>
+            <span id="resultEthanol"> Alcool </span>
+            <span id="resultGasoline"> Gasolina </span>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
