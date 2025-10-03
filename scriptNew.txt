@@ -1,0 +1,29 @@
+const fuelForm = document.getElementById("fuelForm");
+const resultSection = document.querySelector(".result");
+const resultText = document.getElementById("resultText");
+const resultEthanol = document.getElementById("resultEthanol");
+const resultGasoline = document.getElementById("resultGasoline");
+const infoIcon = document.querySelector(".info");
+const toolTip = document.querySelector(".tool-tip");
+fuelForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const ethanolPrice = parseFloat(document.getElementById("ethanolPrice").value.replace(",", "."));
+    const gasolinePrice = parseFloat(document.getElementById("gasolinePrice").value.replace(",", ".")); 
+    if (isNaN(ethanolPrice) || isNaN(gasolinePrice) || ethanolPrice <= 0 || gasolinePrice <= 0) {
+        alert("Por favor, insira preços válidos para ambos os combustíveis.");
+        return;
+    }
+
+    const isEthanolBetter = (ethanolPrice / gasolinePrice) < 0.7;
+    resultText.textContent = isEthanolBetter ? "Compensa usar:" : "Compensa usar gasolina?";
+    resultEthanol.style.display = isEthanolBetter ? "block" : "none";
+    resultGasoline.style.display = isEthanolBetter ? "none" : "block";
+    resultSection.classList.remove("hidden");
+});
+infoIcon.addEventListener("mouseover", function() {
+    toolTip.style.display = "inline";
+});
+infoIcon.addEventListener("mouseout", function() {
+    toolTip.style.display = "none";
+}); 

@@ -17,24 +17,24 @@ body{
 
 .logo{
  max-width: 227px;
-    margin-top: 20px;
+    
 }
 .container{
         background-color: #2d333b;
-        max-width: 320px;
+        max-width: 720px;
         display: flex;
         flex-direction: column;
         align-items: center;
         border-radius: 8px;
         box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
-        padding: 10px;
+        padding: 10px 30px;
         text-align: center;
  
 }
 
 .title{
-    font-size: 24px;
-    margin: 20px 0;
+    font-size: 20px;
+    margin: 5px 0;
 }
 
 #fuelForm{
@@ -49,7 +49,10 @@ body{
     margin: 4px 0;
     border: none;
     border-radius: 8px;
-    font-size: 16px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+
 
 }
 
@@ -73,10 +76,12 @@ body{
 .label{
     text-align: left;
     margin-top: 10px;
+    font-size: 14px;
+    
 }
 
 .result{
-    background-color: #22272e;
+    background-color: rgb(255, 255, 255);
     padding: 15px;
     border-radius: 8px;
     max-width: fit-content;
@@ -86,11 +91,19 @@ body{
     display: flex;
     flex-direction: column;
     user-select: none;
+    transition: background-color 0.3s, transform 0.3s;
 }
+
+/*
+.result:hover{
+    background-color: #0d1116;
+    transform: scale(1.02);
+}*/
 
 #resultText{
     font-weight: bold;
     margin-bottom: 10px;
+    color: #070707;
 }
 
 #resultEthanol{
@@ -98,5 +111,36 @@ body{
 }
 
 #resultGasoline{
-    color: #f44336;
+    color: #4CAF50;
 }
+
+.info{
+    position: fixed;
+    bottom: 20px;
+    right: 14px;
+    }
+
+.info-img{
+    width: 66px;
+    height: 66px;
+
+}
+
+.tool-tip {
+    background-color: #0f0f0f;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    position: relative;
+    bottom: 18px;
+    display: none;
+}
+
+.info:hover .tool-tip {
+    display: inline;
+}
+
+.hidden{
+    display: none;
+}
+

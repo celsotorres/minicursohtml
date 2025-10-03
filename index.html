@@ -14,7 +14,7 @@
         <img src="./assets/logo.png" alt="logo da calculadora de gasolina ou etanol">
         <h1 class="title">Qual melhor opção?</h1>
 
-        <form id="fuelForm">
+        <form onsubmit="calcular(event)" id="fuelForm">
             <label class="label" for="gasolinePrice">Preço da Gasolina (R$):</label>
             <input class="input" type="number" id="gasolinePrice" step="0.01" required>
          
@@ -24,14 +24,20 @@
             <button class="button" type="submit">Calcular</button>
         </form>
 
-        <section class="result">
-            <span id="resultText">Compensa usar álcool?</span>
+        <section id="resultSection" class="result hidden">
+            <span id="resultText">Compensa usar: </span>
             <span id="resultEthanol"> Alcool </span>
             <span id="resultGasoline"> Gasolina </span>
 
         </section>
 
     </main>
-
+    <div class="info">
+        <span class="tool-tip">Veja como é feito o cálculo:</span>
+        <a href="./calculo.html" >
+            <img class="info-img" src="./assets/info.png" alt="Veja como é feito o cálculo">
+        </a>
+    </div>
+    <script src="./script.js"></script>
 </body>
 </html>
